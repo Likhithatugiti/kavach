@@ -1,0 +1,28 @@
+{
+  "name": "kavach-round2",
+  "version": "1.0.0",
+  "description": "Kavach — One-tap evidence capture and first-hour guide for sextortion and online harassment (iQOO Builders Hackathon Round 2)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/smoke.test.js",
+    "android:init": "npx cap add android && npx cap sync android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "openai": "^4.67.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
